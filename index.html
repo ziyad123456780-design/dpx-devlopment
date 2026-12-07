@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dpx Pc Check — متجر فحص الأجهزة</title>
+<meta name="description" content="Dpx Pc Check: تراخيص Dpx Pc Check لفريق الستاف، بالدينار الجزائري.">
+<style>
+:root{--bg:#050507;--glass:rgba(12,17,24,.62);--line:rgba(90,153,255,.2);--mut:#9ea2a9;--tx:#f6f9ff;--b:#2a7cff;--b2:#0040a8}
+*{box-sizing:border-box;letter-spacing:0!important}input[type=url],input[type=password]{direction:ltr;text-align:right}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--tx);font:16px/1.7 "Segoe UI",Tahoma,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(ellipse at 50% -15%,#11336a,transparent 45%),radial-gradient(ellipse at 0 60%,#071326,transparent 35%),#050507}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
+.w{max-width:1200px;margin:auto;padding:20px}
+.glass{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);box-shadow:0 24px 80px #000a,inset 0 1px #ffffff1c;border-radius:22px;position:relative}
+.glass:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(135deg,#ffffff12,transparent 40%)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;position:sticky;top:12px;z-index:10}
+nav b{letter-spacing:.14em;font-size:13px}nav b i{color:var(--b);font-style:normal}
+.btn{border:1px solid var(--line);background:#ffffff0d;border-radius:99px;padding:10px 17px;text-decoration:none;display:inline-flex;gap:8px;align-items:center;justify-content:center;transition:.2s}
+.btn:hover{background:#ffffff1c;transform:translateY(-1px)}.btn:focus-visible,.field:focus-visible,.card:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+.btn.p{border:0;font-weight:700;background:linear-gradient(120deg,#6aa3ff,#0b57d0 58%,#00358b);box-shadow:0 8px 28px #0051d440,inset 0 1px #ffffff70}
+.hero{text-align:center;padding:50px 10px 36px;position:relative}
+.hero:before{content:"";position:absolute;left:50%;top:0;width:min(700px,90vw);height:300px;transform:translateX(-50%);background:radial-gradient(ellipse,#0056e035,transparent 68%);filter:blur(20px);z-index:-1}
+.logo{width:min(560px,88vw);height:auto;display:block;margin:0 auto 14px;filter:drop-shadow(0 0 16px #1a72ffaa) drop-shadow(0 14px 30px #000);animation:rev 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rev{from{opacity:0;transform:translateY(24px) scale(.9);filter:blur(12px)}to{opacity:1;transform:none}}
+.eb{color:#78acff;letter-spacing:.24em;text-transform:uppercase;font-size:11px;font-weight:800}
+h1{font-size:clamp(34px,6vw,64px);line-height:1.05;letter-spacing:-.045em;margin:12px 0}
+h1 span{background:linear-gradient(100deg,#fff,#9ac1ff 40%,#1467ed 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:560px;margin:0 auto 22px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:10px 0 22px}
+.field{background:#ffffff0b;border:1px solid var(--line);border-radius:14px;padding:11px 14px;outline:none;min-width:0;width:100%}
+.field option{background:#0a0d12}.tools .field{width:min(300px,100%)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:8px}
+.chip{border:1px solid var(--line);background:#ffffff08;border-radius:99px;padding:7px 14px;font-size:13px}.chip[aria-pressed=true]{background:linear-gradient(120deg,#4a8fff,#0040a8);border-color:transparent;font-weight:700}
+h2{font-size:26px;letter-spacing:-.03em;margin:34px 0 4px}.sub{color:var(--mut);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{overflow:hidden;cursor:pointer;transition:.25s}.card:hover{transform:translateY(-4px);border-color:#5898ff88;box-shadow:0 25px 60px #000a,0 0 34px #1266ed1f}
+.cv{height:150px;display:grid;place-items:center;font-size:42px;background:radial-gradient(ellipse at 50% 0,#184ca0,#08111f 75%);position:relative;overflow:hidden}.cv img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:10px;right:10px;font-size:11px;font-weight:800;letter-spacing:.07em;padding:5px 10px;border-radius:99px;background:#070e19dd;border:1px solid #649fff55;color:#b5d1ff}
+.tag.f{color:#9dffc0;border-color:#5dff9a55}
+.heart{position:absolute;top:8px;left:8px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#070e19dd;font-size:17px}
+.cb{padding:15px}.mt{display:flex;justify-content:space-between;color:var(--mut);font-size:12px}
+.cb h3{margin:6px 0 4px;font-size:18px}.cb p{margin:0;color:var(--mut);font-size:13px;min-height:42px}
+.bt{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.pr{font-weight:800;font-size:18px}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:40px;border:1px dashed var(--line);border-radius:18px}
+.mb{position:fixed;inset:0;background:#02030acc;display:none;align-items:center;justify-content:center;padding:14px;z-index:50}.mb.on{display:flex}
+.md{width:min(560px,100%);max-height:92vh;overflow:auto;padding:22px;background:rgba(8,10,14,.95)}.md.big{width:min(820px,100%)}
+.x{position:absolute;top:14px;left:14px;z-index:2}
+.fg{display:grid;gap:10px;margin-top:14px}.fg label{font-size:12px;color:#c9ced6;display:grid;gap:5px}.r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ul.l{padding-right:20px;color:#d0d5dd}.kv{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.kv span{border:1px solid var(--line);border-radius:10px;padding:4px 10px;font-size:12px;color:var(--mut)}
+.row{display:flex;gap:10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;background:#ffffff06}.row .g{flex:1;min-width:0}.row small{color:var(--mut)}
+.tabs{display:flex;gap:8px;margin:12px 0}.msg{color:#b4d1ff;font-size:13px;min-height:18px}
+footer{text-align:center;color:#747980;font-size:13px;padding:40px 10px 20px;border-top:1px solid #5395ff1a;margin-top:40px}footer a{margin:0 8px}
+.hid{display:none!important}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:99;padding:11px 18px;border-radius:99px}
+@media(max-width:560px){.r2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* ===== iOS 26 Liquid Glass ===== */
+:root{--sp:cubic-bezier(.34,1.56,.64,1);--gl:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04) 45%,rgba(90,153,255,.07));--edge:inset 0 1px 1px rgba(255,255,255,.38),inset 0 -1px 1px rgba(110,166,255,.22),inset 0 0 22px rgba(255,255,255,.04)}
+body{font-family:-apple-system,"SF Arabic","SF Pro Text","Segoe UI",Tahoma,system-ui,sans-serif;background:#040405}
+body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(70px);pointer-events:none}
+body:before{width:60vmax;height:60vmax;top:-22vmax;left:-12vmax;background:radial-gradient(circle,#1256c4 0,#06265a 48%,transparent 70%);opacity:.75;animation:blob 22s ease-in-out infinite alternate}
+body:after{width:50vmax;height:50vmax;bottom:-20vmax;right:-14vmax;background:radial-gradient(circle,#2a7cff 0,#072e6d 45%,transparent 70%);opacity:.5;animation:blob 28s ease-in-out infinite alternate-reverse}
+@keyframes blob{to{transform:translate(8vmax,6vmax) scale(1.18)}}
+.glass{background:var(--gl),rgba(10,17,28,.34);-webkit-backdrop-filter:blur(30px) saturate(190%) brightness(1.08);backdrop-filter:blur(30px) saturate(190%) brightness(1.08);border:1px solid rgba(255,255,255,.14);box-shadow:var(--edge),0 18px 50px rgba(0,0,0,.55);border-radius:30px}
+.glass:before{background:radial-gradient(120% 60% at 50% -10%,rgba(255,255,255,.22),transparent 55%);border-radius:inherit}
+nav.glass{border-radius:999px;padding:9px 12px 9px 18px;max-width:640px;margin:0 auto;top:max(12px,env(safe-area-inset-top))}
+nav b{font-size:14px;font-weight:700}
+.btn{background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.06)),rgba(14,24,40,.35);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);border:1px solid rgba(255,255,255,.18);box-shadow:var(--edge),0 4px 14px rgba(0,0,0,.35);font-weight:600;transition:transform .35s var(--sp),background .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-1px) scale(1.03);background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.1)),rgba(16,33,60,.4)}
+.btn:active{transform:scale(.94)}
+.btn.p{border:1px solid rgba(190,215,255,.45);background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0) 52%),linear-gradient(135deg,rgba(64,137,255,.95),rgba(0,65,170,.92));box-shadow:inset 0 1px 1px rgba(255,255,255,.7),inset 0 -2px 6px rgba(0,34,90,.45),0 10px 30px rgba(0,88,230,.4)}
+.field{background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 2px 8px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.06);border-radius:18px;padding:13px 16px;transition:border-color .25s,box-shadow .25s}
+.field:focus{border-color:rgba(90,153,255,.7);box-shadow:inset 0 2px 8px rgba(0,0,0,.45),0 0 0 4px rgba(42,124,255,.2)}
+.chips{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:5px;width:fit-content;max-width:100%;margin:0 auto 10px;box-shadow:inset 0 2px 6px rgba(0,0,0,.4);overflow-x:auto;flex-wrap:nowrap}
+.chip{border:0;background:transparent;color:#c9cfd8;padding:8px 16px;white-space:nowrap;transition:all .35s var(--sp)}
+.chip[aria-pressed=true]{color:#fff;background:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,.06)),linear-gradient(135deg,rgba(64,137,255,.9),rgba(0,61,160,.9));box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 6px 18px rgba(0,88,230,.4)}
+.tabs .chip{background:rgba(255,255,255,.07)}
+.card{border-radius:32px;transition:transform .45s var(--sp),box-shadow .3s}
+.card:hover{transform:translateY(-6px) scale(1.015);box-shadow:var(--edge),0 30px 70px rgba(0,0,0,.7),0 0 40px rgba(18,102,237,.25)}
+.card:active{transform:scale(.98)}
+.cv{margin:8px 8px 0;border-radius:24px;height:160px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.tag,.heart{-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);background:rgba(6,11,20,.45);border:1px solid rgba(255,255,255,.25);box-shadow:inset 0 1px 1px rgba(255,255,255,.35)}
+.heart{transition:transform .35s var(--sp)}.heart:active{transform:scale(.8)}
+.hero{padding-top:60px}.logo{filter:drop-shadow(0 0 22px #1a72ffbb) drop-shadow(0 18px 34px #000)}
+h2{font-weight:800}
+.mb{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);background:rgba(2,2,6,.55);animation:fade .25s both}
+.md{border-radius:36px;background:var(--gl),rgba(7,11,18,.62);animation:sheet .55s var(--sp) both}
+@keyframes sheet{from{opacity:0;transform:translateY(40px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}}
+.row{border-radius:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+.kv span{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:5px 12px}
+.toast{background:var(--gl),rgba(10,17,28,.6);animation:sheet .5s var(--sp) both;border-radius:999px}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+footer{border-top:1px solid rgba(255,255,255,.08)}
+@media(max-width:560px){nav.glass{margin:0 4px}.cv{height:190px}.glass{border-radius:26px}}
+@media(prefers-reduced-transparency:reduce){.glass,.btn,.md{-webkit-backdrop-filter:none;backdrop-filter:none;background:#0a101a}}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.st{padding:12px 8px;text-align:center;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}.st b{display:block;font-size:24px;line-height:1.1}.st span{font-size:11px;color:var(--mut)}.st.hot{border-color:rgba(90,153,255,.6);background:rgba(42,124,255,.16)}
+.ib{padding:0;min-width:40px;height:40px;border-radius:50%}
+.sw{display:flex;align-items:center;gap:6px;cursor:pointer}.sw input{position:absolute;opacity:0;width:0;height:0}.sw i{width:46px;height:28px;border-radius:99px;background:rgba(255,255,255,.14);position:relative;transition:.3s;box-shadow:inset 0 2px 5px rgba(0,0,0,.4)}.sw i:after{content:"";position:absolute;top:3px;right:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.35s var(--sp);box-shadow:0 2px 6px rgba(0,0,0,.45)}.sw input:checked+i{background:#30d158}.sw input:checked+i:after{transform:translateX(-18px)}.sw input:focus-visible+i{outline:2px solid var(--b)}
+.bd{border-radius:99px;padding:3px 12px;font-size:12px;font-weight:700;color:var(--c);border:1px solid var(--c);background:rgba(0,0,0,.25)}
+@media(max-width:560px){.sg{grid-template-columns:repeat(2,1fr)}}
+.row .g{flex:1 1 150px;min-width:150px}#lst small{white-space:nowrap}#lst .row{justify-content:flex-end}
+.logo{width:auto;font-weight:900;font-size:clamp(44px,11vw,96px);line-height:1;direction:ltr;margin:0 auto 18px;background:linear-gradient(100deg,#fff,#bcd7ff 45%,#2f7bff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px #2f7bffaa) drop-shadow(0 14px 30px #000)}.logo span{color:inherit}
+
+/* Dpx member control center */
+.cp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin:14px 0}
+.cp-stat{padding:14px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.055);box-shadow:inset 0 1px #ffffff14}
+.cp-stat b{display:block;font-size:25px;line-height:1.2}.cp-stat small{color:var(--mut)}
+.cp-panel{padding:16px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.045);margin:12px 0}
+.cp-progress{height:13px;background:#ffffff18;border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.cp-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#65a5ff,#1264e8);border-radius:99px;transition:width .5s ease;box-shadow:0 0 18px #2a7cff88}
+.cp-pin{font-size:38px;font-weight:900;letter-spacing:.22em!important;text-align:center;direction:ltr;color:#d7e7ff;text-shadow:0 0 24px #2a7cff88;padding:10px}
+.cp-report{white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto;background:#03070d;border:1px solid var(--line);border-radius:14px;padding:12px;font:12px/1.6 ui-monospace,monospace;direction:ltr;text-align:left}
+.cp-badge{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:12px;color:#bcd7ff}
+.cp-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+</style></head><body>
+<div class="w">
+<nav class="glass"><b>DPX <i>PC CHECK</i></b><span style="display:flex;gap:8px"><a class="btn" href="#wish" id="wl">♥ <span id="wc">0</span></a><button class="btn" id="control">لوحة التحكم</button><button class="btn" id="adm">⌘ الأدمن</button></span></nav>
+<header class="hero">
+<div class="logo" role="img" aria-label="Dpx Pc Check">DPX <span>PC CHECK</span></div>
+<div class="eb">أداة فحص الأجهزة · Dpx</div>
+<h1>افحص الجهاز.<br><span>بسرعة وثقة.</span></h1>
+<p>بوابة Dpx Pc Check: تراخيص آمنة، رموز PIN للفحص، تقارير مفصلة ولوحة تحكم للأعضاء.</p>
+<a class="btn p" href="#store">شاهد التراخيص ↓</a>
+</header>
+<main id="store">
+<div class="tools"><input class="field" id="q" type="search" placeholder="ابحث عن ترخيص…" aria-label="ابحث عن منتج"><select class="field" id="tier" aria-label="النوع"><option value="all">الكل (مجاني + مدفوع)</option><option value="free">المجاني فقط</option><option value="premium">المدفوع فقط</option></select></div>
+<div class="chips" id="chips"></div>
+<div id="secs"></div>
+</main>
+<footer><div><a href="#" data-dc>Discord</a><a href="#" data-dc>الدعم</a></div><p>© <span id="yr"></span> Dpx Pc Check · أداة فحص الأجهزة</p></footer>
+</div>
+
+<div class="mb" id="m-prod"><div class="md big glass" role="dialog" aria-modal="true"><button class="btn x" data-x>✕</button><div id="pbody"></div></div></div>
+<div class="mb" id="m-buy"><div class="md glass" role="dialog" aria-modal="true"><button class="btn x" data-x>✕</button><div id="bbody"></div></div></div>
+<div class="mb" id="m-adm"><div class="md big glass" role="dialog" aria-modal="true"><button class="btn x" data-x>✕</button><div id="abody"></div></div></div>
+<div class="mb" id="m-control"><div class="md big glass" role="dialog" aria-modal="true"><button class="btn x" data-x>✕</button><div id="cpbody"></div></div></div>
+
+<script>
+const $=id=>document.getElementById(id),K={p:'sk_products_ar',r:'sk_requests',h:'sk_admin2',w:'sk_wish',c:'sk_cfg'};
+const API='/api';let apiToken=sessionStorage.getItem('dpx_admin_token')||'';const DISCORD=(JSON.parse(localStorage.getItem(K.c)||'{}').discord)||'https://discord.com/';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u)?u:'#';
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));if(apiToken&&[K.p,K.r,K.c].includes(k))pushState()}catch(e){toast('مساحة التخزين ممتلئة، احذف بعض الصور أو استعمل صوراً أقل')}};
+async function pushState(){try{await fetch(API+'/state',{method:'PUT',headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiToken},body:JSON.stringify({p:ld(K.p,[]),r:ld(K.r,[]),c:ld(K.c,{})})})}catch(e){console.warn('تعذر مزامنة البيانات مع الخادم',e)}}
+async function loadRemote(){try{const h=apiToken?{'Authorization':'Bearer '+apiToken}:{};const res=await fetch(API+'/state',{headers:h});if(!res.ok)return;const d=await res.json();if(Array.isArray(d.p)){P=d.p;localStorage.setItem(K.p,JSON.stringify(P))}if(d.c){localStorage.setItem(K.c,JSON.stringify(d.c))}if(Array.isArray(d.r)&&apiToken)localStorage.setItem(K.r,JSON.stringify(d.r));render();}catch(e){console.warn('الخادم غير متاح؛ سيتم استخدام البيانات المحلية',e)}}
+
+shrink=f=>new Promise((res,rej)=>{const u=URL.createObjectURL(f),i=new Image;i.onload=()=>{const k=Math.min(1,900/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);const x=c.getContext('2d');x.fillStyle='#0a0d12';x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.78))};i.onerror=()=>rej();i.src=u});
+const uid=()=>crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random());
+const seed=[
+{id:'s1',name:'Dpx Pc Check — ترخيص 30 يوم',fw:'30 يوم',tier:'premium',price:1500,cat:'تراخيص',sum:'مفتاح ترخيص لمدة 30 يوماً لصفحة الستاف وأداة فحص الأجهزة.',feat:['رمز PIN خاص بكل لاعب ولمرة واحدة','صفحة للستاف لعرض نتائج الفحص','الترخيص يصلح لحد 4 ستاف','ينتهي المفتاح تلقائياً بعد 30 يوماً'],req:['جهاز يعمل بنظام ويندوز'],inst:['ادخل صفحة الستاف بمفتاح الترخيص','اكتب Discord ID للاعب لتحصل على PIN','يدخل اللاعب الـ PIN في أداة الفحص'],ver:'1.0.0',log:['1.0.0 – الإصدار الأول'],pub:true,dl:'',at:2},
+{id:'s2',name:'Dpx Pc Check — ترخيص 60 يوم',fw:'60 يوم',tier:'premium',price:2500,cat:'تراخيص',sum:'مفتاح ترخيص لمدة 60 يوماً لصفحة الستاف وأداة فحص الأجهزة.',feat:['رمز PIN خاص بكل لاعب ولمرة واحدة','صفحة للستاف لعرض نتائج الفحص','الترخيص يصلح لحد 4 ستاف','ينتهي المفتاح تلقائياً بعد 60 يوماً'],req:['جهاز يعمل بنظام ويندوز'],inst:['ادخل صفحة الستاف بمفتاح الترخيص','اكتب Discord ID للاعب لتحصل على PIN','يدخل اللاعب الـ PIN في أداة الفحص'],ver:'1.0.0',log:['1.0.0 – الإصدار الأول'],pub:true,dl:'',at:1}];
+let P=ld(K.p,null);if(!P){P=seed;sv(K.p,P)}
+let W=new Set(ld(K.w,[])),fw='all',admin=false;
+const money=p=>p.tier==='free'?'مجاني':Number(p.price).toLocaleString('en-US')+' دج';
+const open=id=>{$(id).classList.add('on')},close=id=>$(id).classList.remove('on');
+document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>b.closest('.mb').classList.remove('on'));
+document.querySelectorAll('.mb').forEach(m=>m.onclick=e=>{if(e.target===m)m.classList.remove('on')});
+addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.mb.on').forEach(m=>m.classList.remove('on'))});
+document.querySelectorAll('[data-dc]').forEach(a=>{a.href=DISCORD;a.target='_blank';a.rel='noopener'});
+function toast(t){const d=document.createElement('div');d.className='toast glass';d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),2400)}
+function card(p){return `<article class="card glass" tabindex="0" data-id="${p.id}" aria-label="${esc(p.name)}"><div class="cv">${p.img?`<img src="${esc(p.img)}" alt="">`:'✦'}<span class="tag ${p.tier==='free'?'f':''}">${p.tier==='free'?'مجاني':'مدفوع'}</span><button class="heart" data-w="${p.id}" aria-label="المفضلة">${W.has(p.id)?'♥':'♡'}</button></div><div class="cb"><div class="mt"><span>${esc(p.fw)}</span><span>v${esc(p.ver)}</span></div><h3>${esc(p.name)}</h3><p>${esc(p.sum)}</p><div class="bt"><span class="pr">${money(p)}</span><span class="btn p" style="padding:7px 14px">عرض</span></div></div></article>`}
+function render(){
+ const s=$('q').value.toLowerCase(),t=$('tier').value,live=P.filter(p=>p.pub);
+ const L=live.filter(p=>(fw==='all'||p.fw===fw)&&(t==='all'||p.tier===t)&&(p.name+p.sum+p.cat).toLowerCase().includes(s));
+ const sec=(h,sb,a)=>a.length?`<h2>${h}</h2><p class="sub">${sb}</p><div class="grid">${a.map(card).join('')}</div>`:'';
+ let h='';
+ if(!L.length)h='<div class="grid"><div class="empty">لا توجد منتجات مطابقة لبحثك.</div></div>';
+ else if(s||fw!=='all'||t!=='all')h=sec('النتائج',L.length+' منتج',L);
+ else h=sec('منتجات مجانية','حمّلها فوراً',L.filter(p=>p.tier==='free'))+sec('منتجات مدفوعة','تُسلَّم يدوياً عبر Discord',L.filter(p=>p.tier==='premium'));
+ if(W.size&&location.hash==='#wish')h=sec('مفضلتك','محفوظة على هذا الجهاز',live.filter(p=>W.has(p.id)))||'<div class="grid"><div class="empty">لا توجد عناصر في المفضلة بعد.</div></div>';
+ $('secs').innerHTML=h;$('wc').textContent=W.size;
+ $('chips').innerHTML=['all','30 يوم','60 يوم'].map(f=>`<button class="chip" aria-pressed="${fw===f}" data-fw="${f}">${f==='all'?'كل المدد':f}</button>`).join('');
+}
+document.addEventListener('click',e=>{const gi=e.target.closest('[data-gi]');if(gi){$('gmain').src=window._g[+gi.dataset.gi];return}
+ const f=e.target.closest('[data-fw]');if(f){fw=f.dataset.fw;render();return}
+ const w=e.target.closest('[data-w]');if(w){e.stopPropagation();const id=w.dataset.w;W.has(id)?W.delete(id):W.add(id);sv(K.w,[...W]);render();return}
+ const c=e.target.closest('.card');if(c)showProd(c.dataset.id)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList.contains('card'))showProd(e.target.dataset.id)});
+addEventListener('hashchange',render);
+$('q').oninput=render;$('tier').onchange=render;
+function showProd(id){const p=P.find(x=>x.id===id);if(!p)return;
+ const rv=ld('sk_rev_'+id,[]).filter(r=>r.ok);
+ $('pbody').innerHTML=`${gal(p)}<div class="eb">${esc(p.cat||'منتج')}</div><h2 style="margin:6px 0">${esc(p.name)}</h2><div class="kv"><span>${esc(p.fw)}</span><span>${p.tier==='free'?'مجاني':'مدفوع'}</span><span>الإصدار ${esc(p.ver)}</span><span>${p.dls||0} تحميل</span></div><p style="color:#d0d5dd">${esc(p.sum)}</p>
+ <h3>الميزات</h3><ul class="l">${(p.feat||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ <h3>المتطلبات</h3><ul class="l">${(p.req||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ <h3>طريقة التثبيت</h3><ol class="l">${(p.inst||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+ <h3>سجل الإصدارات</h3><ul class="l">${(p.log||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ <h3>التقييمات</h3>${rv.length?rv.map(r=>`<div class="row"><div class="g"><b>${esc(r.n)}</b> ${'★'.repeat(r.s)}<br><small>${esc(r.t)}</small></div></div>`).join(''):'<p class="sub">لا توجد تقييمات معتمدة بعد.</p>'}
+ <details><summary class="btn" style="margin:6px 0">اكتب تقييماً</summary><form class="fg" id="rf"><input class="field" name="n" placeholder="اسمك" required maxlength="40"><select class="field" name="s"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select><textarea class="field" name="t" placeholder="تقييمك (يُراجَع قبل النشر)" required maxlength="500"></textarea><button class="btn">أرسل للمراجعة</button></form></details>
+ <div class="bt" style="margin-top:18px"><span class="pr" style="font-size:24px">${money(p)}</span>${p.tier==='free'?`<button class="btn p" id="dlb">تحميل</button>`:`<button class="btn p" id="buyb">اشترِ الآن</button>`}</div>`;
+ $('rf').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target),a=ld('sk_rev_'+id,[]);a.push({n:d.get('n'),s:+d.get('s'),t:d.get('t'),ok:false});sv('sk_rev_'+id,a);toast('تم إرسال التقييم للمراجعة');e.target.reset()};
+ if($('dlb'))$('dlb').onclick=()=>{if(!p.dl)return toast('لم يتم تحديد رابط التحميل بعد');p.dls=(p.dls||0)+1;sv(K.p,P);window.open(safeUrl(p.dl),'_blank','noopener');render()};
+ if($('buyb'))$('buyb').onclick=()=>buy(p);
+ open('m-prod')}
+function buy(p){
+ $('bbody').innerHTML=`<div class="eb">دفع يدوي</div><h2 style="margin:6px 0">${esc(p.name)}</h2><div class="pr" style="font-size:26px">${money(p)}</div>
+ <p class="sub">الدفع يتم يدوياً. تواصل معنا عبر Discord، وأرسل اسم المستخدم الخاص بك في الأسفل، وسنؤكد الدفع ونرسل لك رابط التحميل.</p>
+ <a class="btn" href="${esc(safeUrl(DISCORD))}" target="_blank" rel="noopener">تواصل مع المالك على Discord</a>
+ <form class="fg" id="bf"><label>اسم مستخدم Discord الخاص بك<input class="field" name="d" required minlength="2" maxlength="40" placeholder="username" dir="ltr"></label><label>ملاحظة (اختياري)<textarea class="field" name="n" maxlength="300"></textarea></label><button class="btn p">أرسل طلب الشراء</button></form>`;
+ $('bf').onsubmit=async e=>{e.preventDefault();const d=new FormData(e.target),order={id:uid(),pid:p.id,pn:p.name,price:p.price,d:d.get('d').trim(),n:d.get('n').trim(),st:'pending',at:Date.now(),link:''};const b=e.target.querySelector('button[type=submit],button:not([type])');if(b){b.disabled=true;b.textContent='جاري إرسال الطلب…'}try{const res=await fetch(API+'/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(order)});if(!res.ok)throw new Error('server');const saved=await res.json();const r=ld(K.r,[]);r.unshift(saved.order||order);sv(K.r,r);close('m-buy');close('m-prod');toast('تم إرسال طلبك بنجاح ✓')}catch(err){if(b){b.disabled=false;b.textContent='أرسل طلب الشراء'}toast('تعذر إرسال الطلب. حاول لاحقاً أو تواصل عبر Discord.')}};
+ open('m-buy')}
+
+/* ---- licensed member control center ---- */
+let licenseToken=sessionStorage.getItem('dpx_license_token')||'',licenseData=null;window.dpxToolUrl='';
+const roleNames={owner:'Owner',staff:'Staff',buyer:'Buyer',partner:'Partner',tester:'Tester'};
+$('control').onclick=()=>{open('m-control');if(licenseToken)loadMemberPanel();else memberLogin()};
+function memberLogin(){
+ $('cpbody').innerHTML=`<div class="eb">LICENSE ACCESS</div><h2 style="margin:6px 0">لوحة التحكم</h2><p class="sub">أدخل License Key الذي استلمته من الستاف لفتح مساحة حسابك.</p><form class="fg" id="clog"><label>License Key<input class="field" name="key" dir="ltr" autocomplete="off" placeholder="DPX-XXXX-XXXX" required maxlength="40"></label><div class="msg" id="clm"></div><button class="btn p">دخول لوحة التحكم</button></form>`;
+ $('clog').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;try{const res=await fetch(API+'/license/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key:new FormData(e.target).get('key')})});const d=await res.json();if(!res.ok)throw Error(d.error||'invalid');licenseToken=d.token;sessionStorage.setItem('dpx_license_token',licenseToken);await loadMemberPanel()}catch(x){$('clm').textContent='الرخصة غير صحيحة أو منتهية أو تم إيقافها.'}finally{b.disabled=false}};
+}
+async function memberApi(path,options={}){
+ const headers={...(options.headers||{}),'Authorization':'Bearer '+licenseToken};
+ if(options.body)headers['Content-Type']='application/json';
+ const res=await fetch(API+path,{...options,headers});
+ const d=await res.json().catch(()=>({}));
+ if(!res.ok)throw Error(d.error||'تعذر تنفيذ العملية');
+ return d;
+}
+async function loadMemberPanel(){
+ try{const d=await memberApi('/license/dashboard');licenseData=d;window.dpxToolUrl=d.toolUrl||'';renderMemberPanel(d)}
+ catch(e){licenseToken='';sessionStorage.removeItem('dpx_license_token');memberLogin()}
+}
+function renderMemberPanel(d){
+ const l=d.license||{},sc=d.scans||[],pins=d.pins||[],downs=d.downloads||[],latest=sc[0],progress=latest?Math.max(0,Math.min(100,Number(latest.progress||0))):0;
+ const expiry=l.expiresAt?new Date(l.expiresAt).toLocaleDateString('ar'):'غير محدد';
+ const report=latest?(latest.full||latest.summary||{}):null;
+ $('cpbody').innerHTML=`<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap"><div><div class="eb">DPX MEMBER AREA</div><h2 style="margin:5px 0">لوحة التحكم</h2><p class="sub" style="margin:0">${esc(l.name||'عضو Dpx')} · <span class="cp-badge">${esc(roleNames[l.role]||l.role||'Member')}</span></p></div><div class="cp-actions"><button class="btn" id="cpr">تحديث</button><button class="btn" id="cpo">خروج</button></div></div>
+ <div class="cp-grid"><div class="cp-stat"><b>${sc.length}</b><small>عدد الفحوصات</small></div><div class="cp-stat"><b>${downs.length}</b><small>مرات تنزيل الأداة</small></div><div class="cp-stat"><b>${pins.filter(x=>x.expiresAt>Date.now()).length}</b><small>PIN فعّال</small></div><div class="cp-stat"><b>${expiry}</b><small>انتهاء الرخصة</small></div></div>
+ <div class="cp-panel"><h3 style="margin:0 0 5px">تنزيل أداة الفحص</h3><p class="sub">نزّل النسخة المعتمدة من الأداة. سيتم تسجيل عملية التنزيل في حسابك.</p><div class="cp-actions"><button class="btn p" id="cpdl">⬇ تنزيل أداة الفحص</button><span class="cp-badge">${d.toolUrl?'رابط التنزيل جاهز':'الأداة لم تُربط بعد من الأدمن'}</span></div></div>
+ <div class="cp-panel"><h3 style="margin:0 0 5px">توليد PIN للفحص</h3><p class="sub">أنشئ رمزاً من 4 أرقام للشخص الذي سيجري الفحص. صلاحية الرمز 10 دقائق.</p><button class="btn p" id="cppin">＋ توليد PIN جديد</button><div id="pinarea">${pins.slice(0,4).map(p=>`<div class="row"><div class="g"><div class="cp-pin">${esc(p.pin)}</div><small>ينتهي: ${new Date(p.expiresAt).toLocaleTimeString('ar')}</small></div><span class="cp-badge">${p.expiresAt>Date.now()?'نشط':'منتهي'}</span><button class="btn" data-cpcopy="${esc(p.pin)}">نسخ</button></div>`).join('')||'<p class="sub">لم يتم إنشاء PIN بعد.</p>'}</div></div>
+ <div class="cp-panel"><h3 style="margin:0 0 5px">حالة الفحص المباشر</h3><p class="sub">${latest?esc(latest.message||'آخر فحص مسجل'):'بانتظار ربط تطبيق الفحص بالموقع. سيرتفع المؤشر تلقائياً عندما يرسل التطبيق نسبة التقدم.'}</p><div class="cp-progress"><i style="width:${progress}%"></i></div><div class="mt" style="margin-top:7px"><span>${latest?esc(latest.status||'قيد التنفيذ'):'بانتظار التطبيق'}</span><b>${progress}%</b></div><p class="sub" style="margin:8px 0 0">واجهة استقبال التقدم جاهزة: التطبيق يرسل النسبة إلى <code>/api/license/scan-progress</code>.</p></div>
+ <div class="cp-panel"><h3 style="margin:0 0 8px">ملخص الفحص</h3>${latest?`<div class="cp-grid"><div class="cp-stat"><b>${esc(latest.result||'—')}</b><small>النتيجة</small></div><div class="cp-stat"><b>${esc(latest.player||'—')}</b><small>صاحب الفحص</small></div><div class="cp-stat"><b>${new Date(latest.createdAt).toLocaleString('ar')}</b><small>التاريخ</small></div></div><p>${esc(latest.summaryText||'لا يوجد ملخص نصي مرفق.')}</p><details><summary class="btn">عرض نسخة الفحص كاملة</summary><pre class="cp-report">${esc(JSON.stringify(report,null,2))}</pre></details>`:'<p class="sub">لا توجد نتائج فحص حتى الآن. ستظهر هنا عند إرسال التطبيق نتيجة الفحص إلى الموقع.</p>'}</div>
+ <div class="cp-panel"><h3 style="margin:0 0 8px">سجل الفحوصات</h3>${sc.length?sc.slice(0,20).map(s=>`<div class="row"><div class="g"><b>${esc(s.player||'فحص')}</b><br><small>${new Date(s.createdAt).toLocaleString('ar')} · ${esc(s.result||s.status||'—')}</small></div><span class="cp-badge">${Number(s.progress||0)}%</span></div>`).join(''):'<p class="sub">لا يوجد سجل بعد.</p>'}</div>
+ <div class="cp-panel"><h3 style="margin:0 0 8px">سجل التحميلات</h3>${downs.length?downs.slice(0,20).map(x=>`<div class="row"><div class="g"><b>${esc(x.name||'Dpx Pc Check')}</b><br><small>${new Date(x.at).toLocaleString('ar')}</small></div><span class="cp-badge">تم التسجيل</span></div>`).join(''):'<p class="sub">لا توجد تحميلات بعد.</p>'}</div>`;
+ const perms=d.permissions||{};
+ const panels=[...$('cpbody').querySelectorAll('.cp-panel')];
+ const visible=[perms.downloadTool,perms.generatePin,true,perms.viewSummary,perms.viewScanHistory,perms.viewDownloads];
+ panels.forEach((el,i)=>{if(visible[i]===false)el.style.display='none'});
+ if(!perms.viewFullReport){const det=$('cpbody').querySelector('details');if(det)det.style.display='none'}
+ $('cpr').onclick=loadMemberPanel;
+ $('cpo').onclick=()=>{licenseToken='';licenseData=null;sessionStorage.removeItem('dpx_license_token');memberLogin()};
+ $('cppin').onclick=async()=>{try{const x=await memberApi('/license/pin',{method:'POST',body:'{}'});toast('تم توليد PIN بنجاح');await loadMemberPanel()}catch(e){toast(e.message)}};
+ $('cpdl').onclick=async()=>{try{const x=await memberApi('/license/download',{method:'POST',body:'{}'});if(x.url)window.open(safeUrl(x.url),'_blank','noopener');else toast('لم يتم تحديد رابط الأداة بعد')}catch(e){toast(e.message)}};
+ $('pinarea').onclick=e=>{const b=e.target.closest('[data-cpcopy]');if(b)cpy(b.dataset.cpcopy)};
+}
+
+/* ---- admin ---- */
+const DEF='03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4';
+const getH=()=>localStorage.getItem(K.h)||DEF;
+const sha=async s=>{s=String(s).trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));return [...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('')};
+$('adm').onclick=()=>{admin?adminUI():login();open('m-adm')};
+function login(){
+ $('abody').innerHTML=`<div class="eb">منطقة محظورة</div><h2 style="margin:6px 0">تسجيل دخول الأدمن</h2><form class="fg" id="lf"><input class="field" id="pw" type="password" placeholder="كلمة المرور" required autocomplete="current-password"><button class="btn p">دخول</button><div class="msg" id="lm"></div></form><p class="sub">تسجيل الدخول يتم عبر الخادم، وليس داخل المتصفح فقط.</p>`;
+ $('lf').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;try{const res=await fetch(API+'/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:$('pw').value})});const d=await res.json();if(!res.ok)throw new Error(d.error||'تعذر الدخول');apiToken=d.token;sessionStorage.setItem('dpx_admin_token',apiToken);admin=true;await loadRemote();adminUI()}catch(err){$('lm').textContent='كلمة المرور غير صحيحة أو الخادم غير متاح.'}finally{b.disabled=false}}}
+const ST={pending:['جديد','#ff9f0a'],contacted:['تم التواصل','#ffd60a'],paid:['تم الدفع','#30d158'],delivered:['تم التسليم','#9a9a9f'],rejected:['مرفوض','#ff453a']};
+const cpy=t=>{const ok=()=>toast('تم النسخ ✓');if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,()=>{});else{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()}};
+function adminUI(tab='p',q=''){
+ const R=ld(K.r,[]),tot=P.reduce((a,p)=>a+(p.dls||0),0),newR=R.filter(r=>r.st==='pending').length,pendRev=P.reduce((a,p)=>a+ld('sk_rev_'+p.id,[]).filter(r=>!r.ok).length,0);
+ $('abody').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0 12px;padding-left:46px"><h2 style="margin:0">لوحة التحكم</h2><span style="display:flex;gap:6px"><button class="btn" id="vw">👁 المتجر</button><button class="btn" id="out">خروج</button></span></div>
+ <div class="sg"><div class="st"><b>${P.filter(p=>p.pub).length}</b><span>منتج منشور</span></div><div class="st ${newR?'hot':''}"><b>${newR}</b><span>طلب جديد</span></div><div class="st"><b>${tot}</b><span>تحميل</span></div><div class="st ${pendRev?'hot':''}"><b>${pendRev}</b><span>تقييم ينتظرك</span></div></div>
+ <button class="btn p" id="add" style="width:100%;margin:12px 0;padding:14px">＋ إضافة منتج جديد</button>
+ <div class="tabs" style="flex-wrap:wrap">${[['p','📦 المنتجات'],['r','🛒 الطلبات'+(newR?` (${newR})`:'')],['v','⭐ التقييمات'],['l','🔑 الرخص'],['roles','🛡️ صلاحيات الرتب'],['s','⚙️ الإعدادات']].map(([k,l])=>`<button class="chip" aria-pressed="${tab===k}" data-t="${k}">${l}</button>`).join('')}</div><div id="tb"></div>`;
+ $('out').onclick=()=>{admin=false;apiToken='';sessionStorage.removeItem('dpx_admin_token');close('m-adm')};$('vw').onclick=()=>close('m-adm');$('add').onclick=()=>edit();
+ $('abody').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>adminUI(b.dataset.t));
+ const tb=$('tb');
+ if(tab==='p'){
+  tb.innerHTML=(P.length>4?`<input class="field" id="aq" placeholder="🔍 ابحث في منتجاتك" value="${esc(q)}" style="margin-bottom:10px">`:'')+'<div id="lst"></div>';
+  const lst=()=>{const L=P.filter(p=>!q||(p.name+p.sum).toLowerCase().includes(q.toLowerCase()));
+   $('lst').innerHTML=L.length?L.map(p=>`<div class="row" style="flex-wrap:wrap">${p.img?`<img src="${p.img}" alt="" style="width:54px;height:44px;object-fit:cover;border-radius:10px">`:'<span style="font-size:24px">✦</span>'}<div class="g"><b>${esc(p.name)}</b><br><small>${money(p)} · ${esc(p.fw)}</small></div><label class="sw"><input type="checkbox" data-pub="${p.id}" ${p.pub?'checked':''}><i></i><small>${p.pub?'منشور':'مخفي'}</small></label><button class="btn ib" data-ed="${p.id}" aria-label="تعديل">✏️</button><button class="btn ib" data-dup="${p.id}" aria-label="نسخ المنتج">⧉</button><button class="btn ib" data-del="${p.id}" aria-label="حذف">🗑</button></div>`).join(''):'<p class="sub">'+(q?'لا توجد نتائج.':'لا توجد منتجات بعد. اضغط «إضافة منتج جديد» في الأعلى.')+'</p>'};
+  lst();if($('aq'))$('aq').oninput=e=>{q=e.target.value;lst()};
+  tb.onchange=e=>{const id=e.target.dataset.pub;if(!id)return;P.find(x=>x.id===id).pub=e.target.checked;sv(K.p,P);render();adminUI('p',q);toast(e.target.checked?'تم النشر ✓':'تم الإخفاء')};
+  tb.onclick=e=>{const g=a=>e.target.closest(`[data-${a}]`)?.dataset[a],ed=g('ed'),dp=g('dup'),dl=g('del');
+   if(ed)edit(ed);
+   if(dp){const o=P.find(x=>x.id===dp);P=[{...o,id:uid(),name:o.name+' (نسخة)',pub:false,at:Date.now()},...P];sv(K.p,P);render();adminUI('p',q);toast('تم النسخ كمسودة')}
+   if(dl&&confirm('حذف «'+P.find(x=>x.id===dl).name+'» نهائياً؟')){P=P.filter(x=>x.id!==dl);sv(K.p,P);render();adminUI('p',q)}}}
+ if(tab==='r'){
+  const nx={pending:['contacted','✓ تواصلت معه'],contacted:['paid','💰 تم الدفع'],paid:['delivered','📤 سلّمت الرابط']};
+  tb.innerHTML=R.length?R.map(r=>{const [lb,cl]=ST[r.st]||ST.pending;return `<div class="row" style="flex-wrap:wrap;align-items:flex-start"><div class="g"><b>${esc(r.pn)}</b> · ${Number(r.price).toLocaleString('en-US')} دج<br><small>👤 ${esc(r.d)} · ${new Date(r.at).toLocaleDateString('ar')}${r.n?'<br>📝 '+esc(r.n):''}</small></div><span class="bd" style="--c:${cl}">${lb}</span>
+  ${r.st==='paid'||r.st==='delivered'?`<input class="field" dir="ltr" style="width:100%" data-lk="${r.id}" placeholder="الصق رابط التسليم هنا" value="${esc(r.link)}">`:''}
+  <div style="display:flex;gap:6px;flex-wrap:wrap;width:100%">${nx[r.st]?`<button class="btn p" data-nx="${r.id}">${nx[r.st][1]}</button>`:''}<button class="btn ib" data-cp="${esc(r.d)}" aria-label="نسخ اسم الزبون" title="نسخ اسم الزبون">⧉ ${esc(r.d)}</button>${r.link&&(r.st==='paid'||r.st==='delivered')?`<button class="btn" data-msg="${r.id}">نسخ رسالة التسليم</button>`:''}${r.st==='pending'||r.st==='contacted'?`<button class="btn" data-rj="${r.id}">رفض</button>`:''}<button class="btn ib" data-dr="${r.id}" aria-label="حذف">🗑</button></div></div>`}).join(''):'<p class="sub">لا توجد طلبات. لما يطلب زبون الشراء يظهر هنا، ثم تتبع الأزرار خطوة بخطوة: تواصل ← دفع ← تسليم.</p>';
+  const sav=(id,f)=>{const x=ld(K.r,[]),r=x.find(y=>y.id===id);if(r){f(r);sv(K.r,x)}};
+  tb.onchange=e=>{const id=e.target.dataset.lk;if(id){sav(id,r=>r.link=e.target.value.trim());toast('تم حفظ الرابط ✓')}};
+  tb.onclick=e=>{const g=a=>e.target.closest(`[data-${a}]`)?.dataset[a],nxId=g('nx'),cp=g('cp'),ms=g('msg'),rj=g('rj'),dr=g('dr');
+   if(cp)cpy(cp);
+   if(nxId){const lk=(tb.querySelector(`[data-lk="${nxId}"]`)?.value||'').trim(),r=R.find(y=>y.id===nxId);
+    if(r.st==='paid'&&!lk&&!r.link)return toast('الصق رابط التسليم أولاً');
+    sav(nxId,r=>{r.st=nx[r.st][0];if(lk)r.link=lk});adminUI('r')}
+   if(ms){const r=R.find(y=>y.id===ms);cpy(`مرحباً ${r.d} 👋\nتم تأكيد دفعك لمنتج «${r.pn}».\nرابط التحميل: ${r.link}\nشكراً لثقتك في Dpx Pc Check.`)}
+   if(rj){sav(rj,r=>r.st='rejected');adminUI('r')}
+   if(dr&&confirm('حذف هذا الطلب؟')){const x=ld(K.r,[]).filter(y=>y.id!==dr);sv(K.r,x);adminUI('r')}}}
+ if(tab==='v'){const all=P.flatMap(p=>ld('sk_rev_'+p.id,[]).map((r,i)=>({...r,pid:p.id,pn:p.name,i})));
+  tb.innerHTML=all.length?all.map(r=>`<div class="row"><div class="g"><b>${esc(r.pn)}</b> ${'★'.repeat(r.s)} <small>من ${esc(r.n)} · ${r.ok?'معتمد':'ينتظر اعتمادك'}</small><br><small>${esc(r.t)}</small></div><button class="btn ${r.ok?'':'p'}" data-ap="${r.pid}:${r.i}">${r.ok?'إخفاء':'اعتماد'}</button><button class="btn ib" data-rm="${r.pid}:${r.i}" aria-label="حذف">🗑</button></div>`).join(''):'<p class="sub">لا توجد تقييمات. تقييمات الزوار تظهر هنا وتنتظر اعتمادك قبل النشر.</p>';
+  tb.onclick=e=>{const a=e.target.closest('[data-ap]')?.dataset.ap,d=e.target.closest('[data-rm]')?.dataset.rm,[id,i]=(a||d||':').split(':');if(!id)return;const arr=ld('sk_rev_'+id,[]);if(a)arr[i].ok=!arr[i].ok;else arr.splice(i,1);sv('sk_rev_'+id,arr);adminUI('v')}}
+
+ if(tab==='l'){
+  let all=[];
+  const loadLic=async()=>{try{const x=await fetch(API+'/licenses',{headers:{'Authorization':'Bearer '+apiToken}});if(!x.ok)throw 0;all=await x.json();const u=await fetch(API+'/tool-url',{headers:{'Authorization':'Bearer '+apiToken}});if(u.ok)window.dpxToolUrl=(await u.json()).url||'';drawLic()}catch(e){tb.innerHTML='<p class="sub">تعذر جلب الرخص من الخادم.</p>'}};
+  const drawLic=()=>{tb.innerHTML=`<div class="cp-panel"><h3 style="margin:0 0 8px">إنشاء License جديد</h3><form class="fg" id="licf"><label>اسم صاحب الرخصة<input class="field" name="name" maxlength="70" placeholder="اسم العضو أو المشتري" required></label><div class="r2"><label>نوع الحساب<select class="field" name="role"><option value="owner">Owner</option><option value="staff">Staff</option><option value="buyer" selected>Buyer</option><option value="partner">Partner</option><option value="tester">Tester</option></select></label><label>مدة الرخصة بالأيام<input class="field" name="days" type="number" min="0" max="3650" value="30" required></label></div><p class="sub">اكتب 0 إذا تريد رخصة بدون تاريخ انتهاء.</p><button class="btn p">＋ إنشاء License وإظهار المفتاح</button><div id="licmsg" class="msg"></div></form></div>
+  <div class="cp-panel"><h3 style="margin:0 0 8px">رابط تنزيل أداة الفحص</h3><form class="fg" id="toolf"><label>رابط ملف الأداة أو صفحة التنزيل<input class="field" name="url" dir="ltr" type="url" placeholder="https://..." value="${esc(window.dpxToolUrl||'')}"></label><button class="btn">حفظ رابط الأداة</button></form></div>
+  <h3>الرخص الصادرة (${all.length})</h3>${all.length?all.map(x=>`<div class="row" style="flex-wrap:wrap"><div class="g"><b>${esc(x.name)}</b><br><small>${esc(roleNames[x.role]||x.role)} · ${x.expiresAt?('تنتهي '+new Date(x.expiresAt).toLocaleDateString('ar')):'دون انتهاء'} · ${x.codeLast4?'•••• '+esc(x.codeLast4):''}</small></div><span class="cp-badge" style="${x.revoked?'color:#ff7676':''}">${x.revoked?'موقوفة':x.expiresAt&&x.expiresAt<Date.now()?'منتهية':'فعالة'}</span><button class="btn" data-revoke="${x.id}">إيقاف</button></div>`).join(''):'<p class="sub">لم تصدر أي رخص بعد.</p>'}`;
+   $('licf').onsubmit=async e=>{e.preventDefault();const d=new FormData(e.target);try{const res=await fetch(API+'/licenses',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiToken},body:JSON.stringify({name:d.get('name'),role:d.get('role'),days:+d.get('days')})});const x=await res.json();if(!res.ok)throw Error(x.error||'error');$('licmsg').innerHTML=`<b>تم إنشاء الرخصة. انسخ المفتاح وأرسله لصاحب الحساب:</b><div class="row"><code dir="ltr">${esc(x.key)}</code><button class="btn" type="button" id="liccopy">نسخ</button></div>`;$('liccopy').onclick=()=>cpy(x.key);e.target.reset()}catch(x){$('licmsg').textContent='تعذر إنشاء الرخصة: '+x.message}};
+   $('toolf').onsubmit=async e=>{e.preventDefault();try{const res=await fetch(API+'/tool-url',{method:'PUT',headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiToken},body:JSON.stringify({url:new FormData(e.target).get('url')})});if(!res.ok)throw 0;toast('تم حفظ رابط أداة الفحص ✓')}catch(x){toast('تعذر حفظ الرابط')}};
+   tb.onclick=async e=>{const b=e.target.closest('[data-revoke]');if(!b)return;if(!confirm('إيقاف هذه الرخصة؟'))return;try{await fetch(API+'/licenses/'+encodeURIComponent(b.dataset.revoke),{method:'DELETE',headers:{'Authorization':'Bearer '+apiToken}});loadLic()}catch(x){toast('تعذر إيقاف الرخصة')}};
+  };
+  loadLic();
+ }
+
+
+ if(tab==='roles'){
+  const roleMeta={owner:'Owner',staff:'Staff',buyer:'Buyer',partner:'Partner',tester:'Tester'};
+  const permMeta={downloadTool:'تنزيل أداة الفحص',generatePin:'توليد PIN من 4 أرقام',viewSummary:'عرض ملخص الفحص',viewFullReport:'عرض نسخة الفحص الكاملة',viewScanHistory:'عرض سجل الفحوصات',viewDownloads:'عرض سجل التحميلات',runScan:'السماح للتطبيق بإرسال نتائج الفحص'};
+  let selected='owner',matrix={};
+  const load=async()=>{try{const r=await fetch(API+'/role-permissions',{headers:{'Authorization':'Bearer '+apiToken}});if(!r.ok)throw 0;matrix=await r.json();draw()}catch(e){tb.innerHTML='<p class="sub">تعذر تحميل إعدادات الصلاحيات.</p>'}};
+  const draw=()=>{const p=matrix[selected]||{};tb.innerHTML=`<div class="cp-panel"><h3 style="margin:0 0 8px">إعدادات الصلاحيات لكل Role</h3><p class="sub">اختار الرتبة وحدد واش يقدر يدير صاحب الرخصة. التغييرات تتطبق في الموقع والسيرفر.</p><label>اختر الرتبة<select id="rolepick" class="field">${Object.entries(roleMeta).map(([k,v])=>`<option value="${k}" ${selected===k?'selected':''}>${v}</option>`).join('')}</select></label><div style="margin-top:14px">${Object.entries(permMeta).map(([k,v])=>`<label class="row" style="justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid var(--line)"><span>${v}</span><input type="checkbox" data-perm="${k}" ${p[k]?'checked':''} style="width:20px;height:20px;accent-color:#398cff"></label>`).join('')}</div><div class="cp-actions"><button class="btn p" id="saverole">حفظ صلاحيات ${roleMeta[selected]}</button><button class="btn" id="resetrole">استرجاع الافتراضي</button></div><div class="msg" id="rolemsg"></div></div><div class="cp-panel"><b>ملاحظة</b><p class="sub">تغيير الصلاحيات لا يحذف البيانات. يمنع فقط الوصول للميزة، ويمكنك إعادة تفعيلها في أي وقت.</p></div>`};
+  tb.onchange=e=>{if(e.target.id==='rolepick'){selected=e.target.value;draw()}};
+  tb.onclick=async e=>{
+   if(e.target.id==='saverole'){const obj={};tb.querySelectorAll('[data-perm]').forEach(x=>obj[x.dataset.perm]=x.checked);try{const r=await fetch(API+'/role-permissions',{method:'PUT',headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiToken},body:JSON.stringify({role:selected,permissions:obj})});if(!r.ok)throw 0;matrix[selected]=obj;$('rolemsg').textContent='تم حفظ صلاحيات '+roleMeta[selected]+' ✓'}catch(x){$('rolemsg').textContent='تعذر حفظ الصلاحيات.'}}
+   if(e.target.id==='resetrole'){try{const r=await fetch(API+'/role-permissions/reset',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiToken},body:JSON.stringify({role:selected})});if(!r.ok)throw 0;matrix=await (await fetch(API+'/role-permissions',{headers:{'Authorization':'Bearer '+apiToken}})).json();draw();toast('تم استرجاع الصلاحيات الافتراضية')}catch(x){toast('تعذر الاسترجاع')}}
+  };
+  load();
+ }
+
+ if(tab==='s'){
+  tb.innerHTML=`<form class="fg" id="sf"><label>رابط Discord الخاص بك (يظهر في نافذة الشراء)<input class="field" name="d" type="url" placeholder="https://discord.gg/..." value="${esc(DISCORD==='https://discord.com/'?'':DISCORD)}"></label><button class="btn p">حفظ رابط Discord</button></form>
+  <hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><form class="fg" id="whf"><b>إشعارات طلبات الشراء — Discord Webhook</b><p class="sub" style="margin:0">ضع رابط Webhook الخاص بقناة الطلبات. سيُحفظ في الخادم ولن يظهر للزوار.</p><input class="field" name="wh" type="url" dir="ltr" placeholder="https://discord.com/api/webhooks/..."><div class="msg" id="whm"></div><button class="btn p">حفظ Webhook</button></form>
+  <hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><form class="fg" id="pf"><b>تغيير كلمة المرور</b><input class="field" name="o" type="password" placeholder="كلمة المرور الحالية" required><input class="field" name="n" type="password" placeholder="الجديدة (8 أحرف على الأقل)" minlength="8" required><div class="msg" id="pm"></div><button class="btn">تغيير</button></form>
+  <hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><div class="fg"><b>نسخة احتياطية</b><p class="sub" style="margin:0">بيانات المنتجات والطلبات تُحفظ على الخادم. نزّل نسخة احتياطية بشكل دوري.</p><div class="r2"><button class="btn p" id="ex">⬇ تنزيل نسخة</button><label class="btn" style="cursor:pointer">⬆ استرجاع<input type="file" id="im" accept=".json" hidden></label></div></div>`;
+  $('sf').onsubmit=e=>{e.preventDefault();sv(K.c,{...ld(K.c,{}),discord:new FormData(e.target).get('d').trim()});location.reload()};
+  $('whf').onsubmit=async e=>{e.preventDefault();const v=new FormData(e.target).get('wh').trim();try{const res=await fetch(API+'/webhook',{method:'PUT',headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiToken},body:JSON.stringify({url:v})});if(!res.ok)throw 0;$('whm').textContent='تم حفظ Webhook في الخادم ✓';e.target.reset()}catch(x){$('whm').textContent='تعذر الحفظ. تأكد من تشغيل الخادم.'}};
+  $('pf').onsubmit=async e=>{e.preventDefault();const d=new FormData(e.target);try{const res=await fetch(API+'/password',{method:'PUT',headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiToken},body:JSON.stringify({current:d.get('o'),next:d.get('n')})});if(!res.ok)throw 0;e.target.reset();$('pm').textContent='';toast('تم تغيير كلمة المرور ✓')}catch(x){$('pm').textContent='كلمة المرور الحالية غير صحيحة أو تعذر الاتصال بالخادم.'}};
+  $('ex').onclick=()=>{const o={p:P,r:ld(K.r,[]),rev:Object.fromEntries(P.map(p=>[p.id,ld('sk_rev_'+p.id,[])])),cfg:ld(K.c,{})},a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o)],{type:'application/json'}));a.download='dpx-backup.json';a.click()};
+  $('im').onchange=async e=>{try{const o=JSON.parse(await e.target.files[0].text());if(!Array.isArray(o.p)||!Array.isArray(o.r))throw 0;if(!confirm('سيتم استبدال بياناتك الحالية بالنسخة. متابعة؟'))return;localStorage.setItem(K.p,JSON.stringify(o.p));localStorage.setItem(K.r,JSON.stringify(o.r));localStorage.setItem(K.c,JSON.stringify(o.cfg||{}));Object.entries(o.rev||{}).forEach(([k,v])=>localStorage.setItem('sk_rev_'+k,JSON.stringify(v)));location.reload()}catch(x){toast('ملف النسخة غير صالح')}}}}
+
+function edit(id){const p=P.find(x=>x.id===id)||{tier:'free',fw:'30 يوم',price:0,pub:true,ver:'1.0.0'},L=a=>(a||[]).join('\n');
+ let imgs=[...(p.imgs||(p.img?[p.img]:[]))];
+ $('tb').innerHTML=`<form class="fg" id="ef"><h3 style="margin:0">${id?'تعديل المنتج':'إضافة منتج جديد'}</h3>
+ <label>1) اسم المنتج *<input class="field" name="name" required maxlength="80" value="${esc(p.name)}"></label>
+ <label>2) وصف قصير *<input class="field" name="sum" required maxlength="300" value="${esc(p.sum)}"></label>
+ <div class="r2"><label>3) المدة<select class="field" name="fw">${['30 يوم','60 يوم','أخرى'].map(f=>`<option ${p.fw===f?'selected':''}>${f}</option>`).join('')}</select></label><label>4) النوع<select class="field" name="tier"><option value="free" ${p.tier==='free'?'selected':''}>مجاني</option><option value="premium" ${p.tier==='premium'?'selected':''}>مدفوع (بالدينار)</option></select></label></div>
+ <label id="pl">5) السعر بالدينار (دج)<input class="field" name="price" type="number" min="0" step="50" inputmode="numeric" value="${p.price}"></label>
+ <label>6) الصور (اختر صورة أو عدة صور، الأولى هي الغلاف)<input class="field" name="img" type="file" accept="image/*" multiple></label><div id="th" style="display:flex;gap:10px;flex-wrap:wrap"></div>
+ <label>7) رابط التحميل (للمنتج المجاني)<input class="field" name="dl" type="url" placeholder="https://..." value="${esc(p.dl||'')}"></label>
+ <details><summary class="btn">خيارات إضافية (الميزات، المتطلبات، التثبيت…)</summary><div class="fg">
+ <div class="r2"><label>التصنيف<input class="field" name="cat" value="${esc(p.cat||'')}"></label><label>الإصدار<input class="field" name="ver" value="${esc(p.ver)}"></label></div>
+ <label>الميزات (واحدة في كل سطر)<textarea class="field" name="feat">${esc(L(p.feat))}</textarea></label><label>المتطلبات (واحد في كل سطر)<textarea class="field" name="req">${esc(L(p.req))}</textarea></label><label>خطوات التثبيت (خطوة في كل سطر)<textarea class="field" name="inst">${esc(L(p.inst))}</textarea></label><label>سجل الإصدارات (سطر لكل إصدار)<textarea class="field" name="log">${esc(L(p.log))}</textarea></label></div></details>
+ <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" name="pub" ${p.pub?'checked':''}> انشره في المتجر الآن (إذا لم تفعّله يبقى مسودة ولن يراه الزوار)</label>
+ <div class="msg" id="em"></div><div class="r2"><button class="btn p">حفظ</button><button type="button" class="btn" id="cn">إلغاء</button></div></form>`;
+ const F=$('ef'),th=()=>{$('th').innerHTML=imgs.map((s,k)=>`<div style="position:relative"><img src="${s}" alt="" style="width:76px;height:60px;object-fit:cover;border-radius:10px;border:1px solid var(--line)"><button type="button" data-ri="${k}" class="btn" style="position:absolute;top:-8px;left:-8px;padding:0;width:24px;height:24px" aria-label="حذف الصورة">✕</button></div>`).join('')},tg=()=>$('pl').classList.toggle('hid',F.elements.tier.value==='free');
+ th();tg();F.elements.tier.onchange=tg;
+ $('th').onclick=e=>{const k=e.target.closest('[data-ri]')?.dataset.ri;if(k!=null){imgs.splice(+k,1);th()}};
+ F.elements.img.onchange=async e=>{let er='';$('em').textContent='جاري تجهيز الصور…';for(const f of [...e.target.files]){if(imgs.length>=6){er='الحد الأقصى 6 صور.';break}try{imgs.push(await shrink(f))}catch(x){er='تعذّر قراءة «'+f.name+'»، استعمل JPG أو PNG.'}}e.target.value='';th();$('em').textContent=er};
+ $('cn').onclick=()=>adminUI();
+ F.onsubmit=e=>{e.preventDefault();const d=new FormData(F),sp=k=>d.get(k).split('\n').map(s=>s.trim()).filter(Boolean),tier=d.get('tier'),price=tier==='free'?0:+d.get('price');
+  if(tier==='premium'&&!(price>0))return $('em').textContent='اكتب سعراً أكبر من 0 للمنتج المدفوع.';
+  const n={...p,id:p.id||uid(),name:d.get('name').trim(),sum:d.get('sum').trim(),fw:d.get('fw'),tier,price,cat:d.get('cat').trim(),ver:d.get('ver').trim()||'1.0.0',dl:d.get('dl').trim(),img:imgs[0]||'',imgs,feat:sp('feat'),req:sp('req'),inst:sp('inst'),log:sp('log'),pub:!!d.get('pub'),at:p.at||Date.now()};
+  const np=p.id?P.map(x=>x.id===p.id?n:x):[n,...P];
+  try{sv(K.p,np)}catch(x){return $('em').textContent='مساحة التخزين ممتلئة: احذف صوراً أو منتجات قديمة ثم أعد المحاولة.'}
+  P=np;render();adminUI();toast(n.pub?'تم الحفظ والنشر ✓':'تم الحفظ كمسودة (غير ظاهر للزوار)')}}
+function gal(p){const a=p.imgs&&p.imgs.length?p.imgs:(p.img?[p.img]:[]);window._g=a;if(!a.length)return'';return `<img id="gmain" src="${a[0]}" alt="${esc(p.name)}" style="width:100%;max-height:340px;object-fit:cover;border-radius:16px;margin:26px 0 8px">`+(a.length>1?`<div style="display:flex;gap:8px;margin-bottom:12px;overflow-x:auto">${a.map((x,k)=>`<img src="${x}" data-gi="${k}" alt="" style="width:76px;height:56px;object-fit:cover;border-radius:10px;cursor:pointer;border:1px solid var(--line)">`).join('')}</div>`:'')}
+try{localStorage.setItem('sk_t','1');localStorage.removeItem('sk_t')}catch(x){document.body.insertAdjacentHTML('afterbegin','<div class="glass" style="padding:10px;text-align:center;margin:8px">⚠ المتصفح يمنع حفظ البيانات. افتح الملف في Chrome عادي (وليس التصفح الخفي).</div>')}
+$('yr').textContent=new Date().getFullYear();render();loadRemote();
+</script></body></html>
